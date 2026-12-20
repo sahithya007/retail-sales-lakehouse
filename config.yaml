@@ -1,0 +1,6 @@
+database_path: data/lakehouse.duckdb
+source_csv: data/sample/retail_sales.csv
+log_level: INFO
+quality:
+  max_null_customer_pct: 5.0
+  min_positive_amount_pct: 95.0

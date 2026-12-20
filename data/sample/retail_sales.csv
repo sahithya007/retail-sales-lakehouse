@@ -1,0 +1,505 @@
+order_id,order_date,customer_id,product_id,product_name,category,quantity,unit_price,discount_pct,amount,city
+ORD00001,2026-11-16,C0029,P002,Mechanical Keyboard,Electronics,1,3499,5,3324.05,Bengaluru
+ORD00002,2026-12-08,C0055,P002,Mechanical Keyboard,Electronics,5,3499,0,17495.0,Hyderabad
+ORD00003,2026-11-15,C0065,P001,Wireless Mouse,Electronics,1,799,0,799.0,Mumbai
+ORD00004,2026-12-16,C0084,P001,Wireless Mouse,Electronics,5,799,0,3995.0,Delhi
+ORD00005,2026-12-08,C0036,P007,Bluetooth Speaker,Electronics,2,1999,10,3598.2,Hyderabad
+ORD00006,2026-11-18,C0020,P003,Cotton T-Shirt,Apparel,4,599,5,2276.2,Bengaluru
+ORD00007,2026-11-25,C0013,P006,Notebook Pack,Stationery,1,299,0,299.0,Chennai
+ORD00008,2026-11-03,C0094,P006,Notebook Pack,Stationery,5,299,5,1420.25,Pune
+ORD00009,2026-12-06,C0038,P002,Mechanical Keyboard,Electronics,4,3499,0,13996.0,Delhi
+ORD00010,2026-12-16,C0009,P006,Notebook Pack,Stationery,5,299,0,1495.0,Hyderabad
+ORD00011,2026-11-15,C0111,P004,Running Shoes,Footwear,3,2799,0,8397.0,Hyderabad
+ORD00012,2026-12-11,C0107,P007,Bluetooth Speaker,Electronics,3,1999,10,5397.3,Chennai
+ORD00013,2026-11-14,C0086,P003,Cotton T-Shirt,Apparel,3,599,5,1707.15,Chennai
+ORD00014,2026-12-05,C0094,P002,Mechanical Keyboard,Electronics,5,3499,0,17495.0,Bengaluru
+ORD00015,2026-11-18,C0119,P003,Cotton T-Shirt,Apparel,4,599,10,2156.4,Delhi
+ORD00016,2026-11-15,C0106,P004,Running Shoes,Footwear,3,2799,0,8397.0,Hyderabad
+ORD00017,2026-11-05,C0028,P006,Notebook Pack,Stationery,4,299,5,1136.2,Mumbai
+ORD00018,2026-11-26,C0114,P006,Notebook Pack,Stationery,2,299,10,538.2,Delhi
+ORD00019,2026-11-09,C0032,P008,Denim Jacket,Apparel,2,1899,5,3608.1,Delhi
+ORD00020,2026-12-08,C0052,P005,Steel Water Bottle,Home,5,449,10,2020.5,Chennai
+ORD00021,2026-12-02,C0012,P004,Running Shoes,Footwear,2,2799,15,4758.3,Hyderabad
+ORD00022,2026-12-14,C0055,P002,Mechanical Keyboard,Electronics,2,3499,0,6998.0,Mumbai
+ORD00023,2026-12-09,C0060,P002,Mechanical Keyboard,Electronics,4,3499,10,12596.4,Mumbai
+ORD00024,2026-12-14,C0093,P005,Steel Water Bottle,Home,5,449,0,2245.0,Hyderabad
+ORD00025,2026-11-19,C0056,P005,Steel Water Bottle,Home,3,449,0,1347.0,Bengaluru
+ORD00026,2026-12-03,C0098,P008,Denim Jacket,Apparel,1,1899,5,1804.05,Bengaluru
+ORD00027,2026-12-09,C0026,P002,Mechanical Keyboard,Electronics,3,3499,15,8922.45,Bengaluru
+ORD00028,2026-12-20,C0119,P006,Notebook Pack,Stationery,2,299,15,508.3,Mumbai
+ORD00029,2026-12-02,C0003,P001,Wireless Mouse,Electronics,5,799,5,3795.25,Hyderabad
+ORD00030,2026-11-04,C0031,P006,Notebook Pack,Stationery,3,299,0,897.0,Mumbai
+ORD00031,2026-11-05,C0098,P002,Mechanical Keyboard,Electronics,1,3499,10,3149.1,Mumbai
+ORD00032,2026-12-06,C0022,P003,Cotton T-Shirt,Apparel,2,599,10,1078.2,Chennai
+ORD00033,2026-12-19,C0094,P007,Bluetooth Speaker,Electronics,2,1999,15,3398.3,Delhi
+ORD00034,2026-12-13,C0084,P004,Running Shoes,Footwear,3,2799,10,7557.3,Chennai
+ORD00035,2026-11-08,C0032,P008,Denim Jacket,Apparel,5,1899,10,8545.5,Bengaluru
+ORD00036,2026-12-08,C0071,P002,Mechanical Keyboard,Electronics,3,3499,0,10497.0,Bengaluru
+ORD00037,2026-12-16,C0081,P004,Running Shoes,Footwear,1,2799,0,2799.0,Hyderabad
+ORD00038,2026-11-22,C0010,P004,Running Shoes,Footwear,1,2799,0,2799.0,Mumbai
+ORD00039,2026-11-14,C0070,P004,Running Shoes,Footwear,3,2799,10,7557.3,Bengaluru
+ORD00040,2026-11-27,C0025,P008,Denim Jacket,Apparel,2,1899,10,3418.2,Hyderabad
+ORD00041,2026-11-28,C0053,P002,Mechanical Keyboard,Electronics,4,3499,5,13296.2,Pune
+ORD00042,2026-11-26,C0094,P001,Wireless Mouse,Electronics,1,799,0,799.0,Chennai
+ORD00043,2026-11-13,C0069,P002,Mechanical Keyboard,Electronics,2,3499,0,6998.0,Pune
+ORD00044,2026-11-18,C0060,P003,Cotton T-Shirt,Apparel,4,599,0,2396.0,Bengaluru
+ORD00045,2026-11-07,C0007,P002,Mechanical Keyboard,Electronics,4,3499,15,11896.6,Delhi
+ORD00046,2026-11-11,C0053,P001,Wireless Mouse,Electronics,1,799,0,799.0,Pune
+ORD00047,2026-11-04,C0022,P008,Denim Jacket,Apparel,2,1899,10,3418.2,Pune
+ORD00048,2026-11-30,C0037,P001,Wireless Mouse,Electronics,4,799,5,3036.2,Pune
+ORD00049,2026-11-19,C0028,P008,Denim Jacket,Apparel,2,1899,0,3798.0,Hyderabad
+ORD00050,2026-11-04,C0075,P001,Wireless Mouse,Electronics,3,799,0,2397.0,Pune
+ORD00051,2026-11-06,C0109,P003,Cotton T-Shirt,Apparel,1,599,15,509.15,Bengaluru
+ORD00052,2026-12-14,C0111,P002,Mechanical Keyboard,Electronics,5,3499,0,17495.0,Bengaluru
+ORD00053,2026-11-16,C0075,P007,Bluetooth Speaker,Electronics,1,1999,15,1699.15,Mumbai
+ORD00054,2026-11-27,C0085,P001,Wireless Mouse,Electronics,5,799,0,3995.0,Mumbai
+ORD00055,2026-12-13,C0092,P006,Notebook Pack,Stationery,3,299,0,897.0,Chennai
+ORD00056,2026-11-09,C0086,P004,Running Shoes,Footwear,3,2799,10,7557.3,Delhi
+ORD00057,2026-12-19,C0120,P005,Steel Water Bottle,Home,4,449,5,1706.2,Hyderabad
+ORD00058,2026-12-07,C0013,P001,Wireless Mouse,Electronics,4,799,15,2716.6,Hyderabad
+ORD00059,2026-11-09,C0120,P004,Running Shoes,Footwear,5,2799,5,13295.25,Chennai
+ORD00060,2026-11-19,C0021,P002,Mechanical Keyboard,Electronics,2,3499,5,6648.1,Pune
+ORD00061,2026-11-01,C0086,P005,Steel Water Bottle,Home,5,449,15,1908.25,Mumbai
+ORD00062,2026-11-17,C0015,P005,Steel Water Bottle,Home,1,449,0,449.0,Hyderabad
+ORD00063,2026-12-09,C0027,P003,Cotton T-Shirt,Apparel,3,599,5,1707.15,Delhi
+ORD00064,2026-12-03,C0063,P006,Notebook Pack,Stationery,2,299,5,568.1,Chennai
+ORD00065,2026-11-18,C0006,P001,Wireless Mouse,Electronics,1,799,10,719.1,Hyderabad
+ORD00066,2026-11-11,C0095,P006,Notebook Pack,Stationery,2,299,5,568.1,Pune
+ORD00067,2026-11-08,C0010,P007,Bluetooth Speaker,Electronics,5,1999,0,9995.0,Delhi
+ORD00068,2026-11-24,C0075,P003,Cotton T-Shirt,Apparel,5,599,0,2995.0,Mumbai
+ORD00069,2026-11-03,C0040,P003,Cotton T-Shirt,Apparel,4,599,0,2396.0,Chennai
+ORD00070,2026-12-14,C0032,P001,Wireless Mouse,Electronics,3,799,0,2397.0,Delhi
+ORD00071,2026-11-27,C0080,P002,Mechanical Keyboard,Electronics,3,3499,15,8922.45,Delhi
+ORD00072,2026-11-12,C0113,P003,Cotton T-Shirt,Apparel,2,599,0,1198.0,Pune
+ORD00073,2026-11-27,C0103,P001,Wireless Mouse,Electronics,2,799,5,1518.1,Delhi
+ORD00074,2026-12-15,C0014,P004,Running Shoes,Footwear,3,2799,0,8397.0,Pune
+ORD00075,2026-11-13,C0105,P001,Wireless Mouse,Electronics,4,799,0,3196.0,Pune
+ORD00076,2026-11-15,C0004,P006,Notebook Pack,Stationery,3,299,0,897.0,Delhi
+ORD00077,2026-11-18,C0111,P004,Running Shoes,Footwear,4,2799,5,10636.2,Hyderabad
+ORD00078,2026-11-26,C0087,P005,Steel Water Bottle,Home,3,449,15,1144.95,Mumbai
+ORD00079,2026-11-17,C0023,P006,Notebook Pack,Stationery,1,299,0,299.0,Mumbai
+ORD00080,2026-12-09,C0056,P005,Steel Water Bottle,Home,1,449,0,449.0,Chennai
+ORD00081,2026-12-03,C0015,P006,Notebook Pack,Stationery,4,299,15,1016.6,Pune
+ORD00082,2026-12-16,C0056,P004,Running Shoes,Footwear,3,2799,0,8397.0,Hyderabad
+ORD00083,2026-11-05,C0086,P004,Running Shoes,Footwear,3,2799,10,7557.3,Chennai
+ORD00084,2026-12-03,C0040,P006,Notebook Pack,Stationery,1,299,5,284.05,Delhi
+ORD00085,2026-12-15,C0038,P007,Bluetooth Speaker,Electronics,3,1999,10,5397.3,Mumbai
+ORD00086,2026-12-13,C0049,P003,Cotton T-Shirt,Apparel,2,599,10,1078.2,Delhi
+ORD00087,2026-11-20,C0052,P003,Cotton T-Shirt,Apparel,5,599,15,2545.75,Mumbai
+ORD00088,2026-11-14,C0056,P001,Wireless Mouse,Electronics,3,799,5,2277.15,Mumbai
+ORD00089,2026-11-29,C0087,P006,Notebook Pack,Stationery,4,299,10,1076.4,Bengaluru
+ORD00090,2026-11-19,C0066,P008,Denim Jacket,Apparel,2,1899,0,3798.0,Delhi
+ORD00091,2026-12-14,C0040,P006,Notebook Pack,Stationery,1,299,0,299.0,Bengaluru
+ORD00092,2026-11-03,C0032,P004,Running Shoes,Footwear,2,2799,0,5598.0,Pune
+ORD00093,2026-12-11,C0074,P002,Mechanical Keyboard,Electronics,4,3499,10,12596.4,Bengaluru
+ORD00094,2026-11-16,C0019,P007,Bluetooth Speaker,Electronics,4,1999,10,7196.4,Delhi
+ORD00095,2026-11-15,C0023,P001,Wireless Mouse,Electronics,1,799,10,719.1,Delhi
+ORD00096,2026-11-16,C0118,P008,Denim Jacket,Apparel,1,1899,15,1614.15,Hyderabad
+ORD00097,2026-12-13,C0068,P008,Denim Jacket,Apparel,2,1899,10,3418.2,Mumbai
+ORD00098,2026-12-17,C0115,P006,Notebook Pack,Stationery,4,299,15,1016.6,Mumbai
+ORD00099,2026-11-11,C0096,P007,Bluetooth Speaker,Electronics,5,1999,10,8995.5,Pune
+ORD00100,2026-12-11,C0036,P008,Denim Jacket,Apparel,3,1899,0,5697.0,Mumbai
+ORD00101,2026-11-29,C0010,P008,Denim Jacket,Apparel,2,1899,5,3608.1,Delhi
+ORD00102,2026-11-22,C0041,P005,Steel Water Bottle,Home,2,449,5,853.1,Mumbai
+ORD00103,2026-11-15,C0050,P002,Mechanical Keyboard,Electronics,2,3499,0,6998.0,Delhi
+ORD00104,2026-11-27,C0053,P003,Cotton T-Shirt,Apparel,2,599,0,1198.0,Chennai
+ORD00105,2026-11-14,C0107,P008,Denim Jacket,Apparel,4,1899,0,7596.0,Pune
+ORD00106,2026-12-19,C0074,P007,Bluetooth Speaker,Electronics,5,1999,0,9995.0,Pune
+ORD00107,2026-11-20,C0097,P008,Denim Jacket,Apparel,1,1899,5,1804.05,Pune
+ORD00108,2026-12-09,C0115,P007,Bluetooth Speaker,Electronics,5,1999,15,8495.75,Bengaluru
+ORD00109,2026-11-28,C0063,P008,Denim Jacket,Apparel,2,1899,5,3608.1,Hyderabad
+ORD00110,2026-12-17,C0022,P007,Bluetooth Speaker,Electronics,3,1999,10,5397.3,Pune
+ORD00111,2026-11-02,C0117,P003,Cotton T-Shirt,Apparel,5,599,15,2545.75,Pune
+ORD00112,2026-11-09,C0111,P001,Wireless Mouse,Electronics,1,799,10,719.1,Pune
+ORD00113,2026-11-25,C0042,P003,Cotton T-Shirt,Apparel,1,599,5,569.05,Bengaluru
+ORD00114,2026-12-19,C0113,P008,Denim Jacket,Apparel,3,1899,5,5412.15,Pune
+ORD00115,2026-11-06,C0061,P005,Steel Water Bottle,Home,4,449,5,1706.2,Hyderabad
+ORD00116,2026-12-12,C0009,P001,Wireless Mouse,Electronics,3,799,0,2397.0,Delhi
+ORD00117,2026-11-13,C0108,P001,Wireless Mouse,Electronics,1,799,0,799.0,Hyderabad
+ORD00118,2026-12-01,C0086,P003,Cotton T-Shirt,Apparel,2,599,0,1198.0,Hyderabad
+ORD00119,2026-12-20,C0048,P004,Running Shoes,Footwear,4,2799,5,10636.2,Bengaluru
+ORD00120,2026-11-07,C0075,P002,Mechanical Keyboard,Electronics,2,3499,5,6648.1,Hyderabad
+ORD00121,2026-11-26,C0092,P005,Steel Water Bottle,Home,5,449,10,2020.5,Bengaluru
+ORD00122,2026-11-07,C0090,P002,Mechanical Keyboard,Electronics,5,3499,0,17495.0,Chennai
+ORD00123,2026-11-23,C0069,P002,Mechanical Keyboard,Electronics,5,3499,0,17495.0,Pune
+ORD00124,2026-12-12,C0044,P006,Notebook Pack,Stationery,1,299,15,254.15,Hyderabad
+ORD00125,2026-11-28,C0047,P007,Bluetooth Speaker,Electronics,4,1999,0,7996.0,Delhi
+ORD00126,2026-11-12,C0094,P008,Denim Jacket,Apparel,2,1899,10,3418.2,Mumbai
+ORD00127,2026-12-20,C0062,P005,Steel Water Bottle,Home,5,449,15,1908.25,Pune
+ORD00128,2026-11-21,C0110,P007,Bluetooth Speaker,Electronics,5,1999,5,9495.25,Bengaluru
+ORD00129,2026-11-16,C0097,P002,Mechanical Keyboard,Electronics,3,3499,10,9447.3,Pune
+ORD00130,2026-12-02,C0109,P007,Bluetooth Speaker,Electronics,3,1999,0,5997.0,Chennai
+ORD00131,2026-11-23,C0103,P003,Cotton T-Shirt,Apparel,4,599,0,2396.0,Chennai
+ORD00132,2026-12-15,C0113,P006,Notebook Pack,Stationery,3,299,15,762.45,Chennai
+ORD00133,2026-11-06,C0031,P001,Wireless Mouse,Electronics,5,799,0,3995.0,Delhi
+ORD00134,2026-12-19,C0031,P007,Bluetooth Speaker,Electronics,4,1999,15,6796.6,Delhi
+ORD00135,2026-11-02,C0012,P008,Denim Jacket,Apparel,4,1899,10,6836.4,Chennai
+ORD00136,2026-11-20,C0085,P004,Running Shoes,Footwear,4,2799,0,11196.0,Mumbai
+ORD00137,2026-12-04,C0045,P006,Notebook Pack,Stationery,4,299,15,1016.6,Pune
+ORD00138,2026-11-18,C0040,P006,Notebook Pack,Stationery,3,299,10,807.3,Chennai
+ORD00139,2026-11-21,C0016,P004,Running Shoes,Footwear,1,2799,0,2799.0,Delhi
+ORD00140,2026-12-18,C0062,P003,Cotton T-Shirt,Apparel,2,599,0,1198.0,Chennai
+ORD00141,2026-11-19,C0030,P005,Steel Water Bottle,Home,1,449,0,449.0,Chennai
+ORD00142,2026-12-16,C0069,P003,Cotton T-Shirt,Apparel,3,599,0,1797.0,Bengaluru
+ORD00143,2026-12-06,C0038,P005,Steel Water Bottle,Home,1,449,0,449.0,Delhi
+ORD00144,2026-11-01,C0074,P003,Cotton T-Shirt,Apparel,4,599,0,2396.0,Chennai
+ORD00145,2026-11-22,C0024,P008,Denim Jacket,Apparel,4,1899,10,6836.4,Hyderabad
+ORD00146,2026-11-05,C0052,P005,Steel Water Bottle,Home,4,449,0,1796.0,Pune
+ORD00147,2026-11-10,C0020,P002,Mechanical Keyboard,Electronics,5,3499,0,17495.0,Mumbai
+ORD00148,2026-11-08,C0072,P005,Steel Water Bottle,Home,1,449,0,449.0,Pune
+ORD00149,2026-11-29,C0117,P004,Running Shoes,Footwear,5,2799,10,12595.5,Pune
+ORD00150,2026-11-20,C0073,P005,Steel Water Bottle,Home,5,449,10,2020.5,Mumbai
+ORD00151,2026-12-19,C0027,P001,Wireless Mouse,Electronics,5,799,0,3995.0,Delhi
+ORD00152,2026-11-11,C0031,P004,Running Shoes,Footwear,3,2799,0,8397.0,Bengaluru
+ORD00153,2026-11-27,C0058,P002,Mechanical Keyboard,Electronics,2,3499,0,6998.0,Delhi
+ORD00154,2026-11-15,C0037,P008,Denim Jacket,Apparel,3,1899,0,5697.0,Delhi
+ORD00155,2026-12-14,C0030,P005,Steel Water Bottle,Home,4,449,0,1796.0,Chennai
+ORD00156,2026-12-05,C0029,P004,Running Shoes,Footwear,4,2799,0,11196.0,Delhi
+ORD00157,2026-11-05,C0008,P003,Cotton T-Shirt,Apparel,3,599,0,1797.0,Bengaluru
+ORD00158,2026-11-19,C0057,P005,Steel Water Bottle,Home,5,449,15,1908.25,Hyderabad
+ORD00159,2026-11-18,C0065,P008,Denim Jacket,Apparel,3,1899,10,5127.3,Mumbai
+ORD00160,2026-12-09,C0006,P008,Denim Jacket,Apparel,4,1899,0,7596.0,Pune
+ORD00161,2026-11-02,C0012,P006,Notebook Pack,Stationery,5,299,5,1420.25,Bengaluru
+ORD00162,2026-11-03,C0098,P001,Wireless Mouse,Electronics,3,799,15,2037.45,Bengaluru
+ORD00163,2026-11-18,C0024,P008,Denim Jacket,Apparel,5,1899,10,8545.5,Mumbai
+ORD00164,2026-12-01,C0045,P007,Bluetooth Speaker,Electronics,4,1999,0,7996.0,Pune
+ORD00165,2026-11-11,C0043,P006,Notebook Pack,Stationery,3,299,0,897.0,Pune
+ORD00166,2026-12-19,C0071,P008,Denim Jacket,Apparel,3,1899,10,5127.3,Hyderabad
+ORD00167,2026-11-17,C0042,P008,Denim Jacket,Apparel,1,1899,5,1804.05,Hyderabad
+ORD00168,2026-12-13,C0112,P007,Bluetooth Speaker,Electronics,5,1999,0,9995.0,Mumbai
+ORD00169,2026-11-13,C0067,P008,Denim Jacket,Apparel,4,1899,0,7596.0,Chennai
+ORD00170,2026-11-14,C0035,P008,Denim Jacket,Apparel,4,1899,0,7596.0,Mumbai
+ORD00171,2026-12-15,C0063,P003,Cotton T-Shirt,Apparel,3,599,10,1617.3,Hyderabad
+ORD00172,2026-12-16,C0021,P001,Wireless Mouse,Electronics,5,799,0,3995.0,Chennai
+ORD00173,2026-11-06,C0029,P001,Wireless Mouse,Electronics,5,799,10,3595.5,Hyderabad
+ORD00174,2026-12-02,C0120,P008,Denim Jacket,Apparel,1,1899,0,1899.0,Delhi
+ORD00175,2026-11-27,C0107,P005,Steel Water Bottle,Home,5,449,5,2132.75,Pune
+ORD00176,2026-12-06,C0019,P008,Denim Jacket,Apparel,2,1899,10,3418.2,Pune
+ORD00177,2026-12-18,C0113,P004,Running Shoes,Footwear,5,2799,15,11895.75,Bengaluru
+ORD00178,2026-11-22,C0120,P002,Mechanical Keyboard,Electronics,3,3499,10,9447.3,Mumbai
+ORD00179,2026-12-17,C0039,P005,Steel Water Bottle,Home,1,449,5,426.55,Mumbai
+ORD00180,2026-12-05,C0062,P008,Denim Jacket,Apparel,2,1899,10,3418.2,Chennai
+ORD00181,2026-11-25,C0059,P006,Notebook Pack,Stationery,5,299,15,1270.75,Chennai
+ORD00182,2026-11-25,C0030,P004,Running Shoes,Footwear,2,2799,15,4758.3,Pune
+ORD00183,2026-12-16,C0117,P001,Wireless Mouse,Electronics,3,799,10,2157.3,Pune
+ORD00184,2026-11-03,C0017,P007,Bluetooth Speaker,Electronics,2,1999,10,3598.2,Mumbai
+ORD00185,2026-11-07,C0068,P006,Notebook Pack,Stationery,1,299,10,269.1,Pune
+ORD00186,2026-12-12,C0020,P001,Wireless Mouse,Electronics,2,799,10,1438.2,Hyderabad
+ORD00187,2026-12-10,C0089,P008,Denim Jacket,Apparel,3,1899,5,5412.15,Pune
+ORD00188,2026-11-25,C0041,P002,Mechanical Keyboard,Electronics,3,3499,15,8922.45,Delhi
+ORD00189,2026-12-10,C0009,P008,Denim Jacket,Apparel,5,1899,0,9495.0,Bengaluru
+ORD00190,2026-11-28,C0013,P005,Steel Water Bottle,Home,2,449,0,898.0,Delhi
+ORD00191,2026-12-15,C0039,P002,Mechanical Keyboard,Electronics,4,3499,0,13996.0,Hyderabad
+ORD00192,2026-11-19,C0046,P001,Wireless Mouse,Electronics,3,799,0,2397.0,Chennai
+ORD00193,2026-12-04,C0053,P007,Bluetooth Speaker,Electronics,2,1999,0,3998.0,Mumbai
+ORD00194,2026-11-06,C0079,P003,Cotton T-Shirt,Apparel,2,599,0,1198.0,Pune
+ORD00195,2026-11-10,C0030,P004,Running Shoes,Footwear,4,2799,15,9516.6,Pune
+ORD00196,2026-12-13,C0002,P005,Steel Water Bottle,Home,4,449,5,1706.2,Pune
+ORD00197,2026-11-05,C0057,P005,Steel Water Bottle,Home,5,449,0,2245.0,Chennai
+ORD00198,2026-11-30,C0109,P005,Steel Water Bottle,Home,4,449,5,1706.2,Chennai
+ORD00199,2026-11-07,C0031,P004,Running Shoes,Footwear,4,2799,10,10076.4,Pune
+ORD00200,2026-12-15,C0038,P006,Notebook Pack,Stationery,5,299,5,1420.25,Hyderabad
+ORD00201,2026-12-07,C0111,P007,Bluetooth Speaker,Electronics,3,1999,0,5997.0,Delhi
+ORD00202,2026-11-19,C0100,P001,Wireless Mouse,Electronics,5,799,10,3595.5,Bengaluru
+ORD00203,2026-12-10,C0033,P006,Notebook Pack,Stationery,2,299,0,598.0,Delhi
+ORD00204,2026-11-20,C0101,P003,Cotton T-Shirt,Apparel,1,599,0,599.0,Pune
+ORD00205,2026-12-17,C0017,P001,Wireless Mouse,Electronics,5,799,5,3795.25,Hyderabad
+ORD00206,2026-11-12,C0026,P005,Steel Water Bottle,Home,3,449,10,1212.3,Bengaluru
+ORD00207,2026-11-18,C0107,P006,Notebook Pack,Stationery,5,299,15,1270.75,Bengaluru
+ORD00208,2026-12-18,C0112,P005,Steel Water Bottle,Home,4,449,5,1706.2,Chennai
+ORD00209,2026-11-10,C0097,P002,Mechanical Keyboard,Electronics,4,3499,0,13996.0,Bengaluru
+ORD00210,2026-11-06,C0102,P007,Bluetooth Speaker,Electronics,5,1999,5,9495.25,Pune
+ORD00211,2026-11-08,C0059,P001,Wireless Mouse,Electronics,3,799,15,2037.45,Chennai
+ORD00212,2026-12-11,C0048,P005,Steel Water Bottle,Home,5,449,10,2020.5,Hyderabad
+ORD00213,2026-12-10,C0114,P004,Running Shoes,Footwear,4,2799,0,11196.0,Mumbai
+ORD00214,2026-12-12,C0009,P006,Notebook Pack,Stationery,5,299,0,1495.0,Delhi
+ORD00215,2026-11-08,C0018,P008,Denim Jacket,Apparel,3,1899,10,5127.3,Hyderabad
+ORD00216,2026-11-08,C0013,P001,Wireless Mouse,Electronics,3,799,10,2157.3,Bengaluru
+ORD00217,2026-11-24,C0086,P003,Cotton T-Shirt,Apparel,4,599,10,2156.4,Delhi
+ORD00218,2026-11-27,C0084,P007,Bluetooth Speaker,Electronics,5,1999,0,9995.0,Hyderabad
+ORD00219,2026-11-18,C0005,P008,Denim Jacket,Apparel,5,1899,10,8545.5,Delhi
+ORD00220,2026-11-29,C0031,P006,Notebook Pack,Stationery,2,299,10,538.2,Chennai
+ORD00221,2026-12-12,C0046,P002,Mechanical Keyboard,Electronics,3,3499,15,8922.45,Hyderabad
+ORD00222,2026-11-08,C0109,P007,Bluetooth Speaker,Electronics,3,1999,0,5997.0,Pune
+ORD00223,2026-11-02,C0007,P002,Mechanical Keyboard,Electronics,2,3499,15,5948.3,Chennai
+ORD00224,2026-11-14,C0009,P004,Running Shoes,Footwear,2,2799,15,4758.3,Mumbai
+ORD00225,2026-11-15,C0043,P004,Running Shoes,Footwear,5,2799,0,13995.0,Bengaluru
+ORD00226,2026-11-09,C0070,P001,Wireless Mouse,Electronics,3,799,0,2397.0,Chennai
+ORD00227,2026-11-09,C0002,P003,Cotton T-Shirt,Apparel,1,599,0,599.0,Chennai
+ORD00228,2026-11-02,C0023,P004,Running Shoes,Footwear,5,2799,5,13295.25,Chennai
+ORD00229,2026-12-04,C0015,P001,Wireless Mouse,Electronics,2,799,10,1438.2,Delhi
+ORD00230,2026-12-20,C0047,P002,Mechanical Keyboard,Electronics,4,3499,10,12596.4,Mumbai
+ORD00231,2026-11-15,C0079,P002,Mechanical Keyboard,Electronics,4,3499,15,11896.6,Hyderabad
+ORD00232,2026-11-04,C0062,P005,Steel Water Bottle,Home,4,449,0,1796.0,Pune
+ORD00233,2026-12-16,C0117,P007,Bluetooth Speaker,Electronics,1,1999,10,1799.1,Pune
+ORD00234,2026-12-09,C0019,P002,Mechanical Keyboard,Electronics,1,3499,5,3324.05,Hyderabad
+ORD00235,2026-12-11,C0075,P003,Cotton T-Shirt,Apparel,3,599,15,1527.45,Mumbai
+ORD00236,2026-12-04,C0038,P006,Notebook Pack,Stationery,4,299,15,1016.6,Pune
+ORD00237,2026-12-12,C0084,P007,Bluetooth Speaker,Electronics,1,1999,0,1999.0,Mumbai
+ORD00238,2026-11-15,C0053,P004,Running Shoes,Footwear,4,2799,10,10076.4,Chennai
+ORD00239,2026-12-17,C0013,P008,Denim Jacket,Apparel,4,1899,10,6836.4,Chennai
+ORD00240,2026-11-24,C0020,P007,Bluetooth Speaker,Electronics,3,1999,5,5697.15,Delhi
+ORD00241,2026-11-06,C0012,P008,Denim Jacket,Apparel,1,1899,0,1899.0,Pune
+ORD00242,2026-12-06,C0008,P002,Mechanical Keyboard,Electronics,3,3499,0,10497.0,Mumbai
+ORD00243,2026-11-23,C0112,P006,Notebook Pack,Stationery,1,299,10,269.1,Delhi
+ORD00244,2026-12-09,C0040,P007,Bluetooth Speaker,Electronics,1,1999,5,1899.05,Chennai
+ORD00245,2026-11-14,C0020,P002,Mechanical Keyboard,Electronics,5,3499,15,14870.75,Delhi
+ORD00246,2026-11-23,C0109,P008,Denim Jacket,Apparel,2,1899,0,3798.0,Mumbai
+ORD00247,2026-12-07,C0029,P006,Notebook Pack,Stationery,1,299,5,284.05,Pune
+ORD00248,2026-11-02,C0024,P001,Wireless Mouse,Electronics,5,799,5,3795.25,Chennai
+ORD00249,2026-11-01,C0024,P005,Steel Water Bottle,Home,3,449,5,1279.65,Bengaluru
+ORD00250,2026-12-18,C0082,P007,Bluetooth Speaker,Electronics,1,1999,0,1999.0,Hyderabad
+ORD00251,2026-11-25,C0054,P002,Mechanical Keyboard,Electronics,5,3499,0,17495.0,Pune
+ORD00252,2026-11-20,C0093,P006,Notebook Pack,Stationery,2,299,5,568.1,Chennai
+ORD00253,2026-11-11,C0097,P002,Mechanical Keyboard,Electronics,1,3499,0,3499.0,Mumbai
+ORD00254,2026-11-29,C0085,P001,Wireless Mouse,Electronics,1,799,5,759.05,Pune
+ORD00255,2026-11-27,C0035,P008,Denim Jacket,Apparel,5,1899,10,8545.5,Bengaluru
+ORD00256,2026-11-08,C0037,P002,Mechanical Keyboard,Electronics,3,3499,10,9447.3,Delhi
+ORD00257,2026-11-03,C0029,P008,Denim Jacket,Apparel,5,1899,5,9020.25,Pune
+ORD00258,2026-11-20,C0028,P001,Wireless Mouse,Electronics,1,799,0,799.0,Bengaluru
+ORD00259,2026-11-08,C0001,P005,Steel Water Bottle,Home,3,449,5,1279.65,Pune
+ORD00260,2026-11-25,C0069,P007,Bluetooth Speaker,Electronics,2,1999,0,3998.0,Delhi
+ORD00261,2026-12-13,C0104,P004,Running Shoes,Footwear,5,2799,15,11895.75,Chennai
+ORD00262,2026-11-28,C0003,P002,Mechanical Keyboard,Electronics,4,3499,0,13996.0,Pune
+ORD00263,2026-11-28,C0074,P002,Mechanical Keyboard,Electronics,3,3499,15,8922.45,Pune
+ORD00264,2026-11-26,C0003,P007,Bluetooth Speaker,Electronics,3,1999,0,5997.0,Chennai
+ORD00265,2026-12-15,C0118,P003,Cotton T-Shirt,Apparel,5,599,10,2695.5,Chennai
+ORD00266,2026-11-16,C0056,P002,Mechanical Keyboard,Electronics,4,3499,0,13996.0,Mumbai
+ORD00267,2026-11-26,C0112,P007,Bluetooth Speaker,Electronics,5,1999,0,9995.0,Chennai
+ORD00268,2026-12-20,C0022,P006,Notebook Pack,Stationery,2,299,5,568.1,Hyderabad
+ORD00269,2026-11-13,C0116,P002,Mechanical Keyboard,Electronics,5,3499,15,14870.75,Chennai
+ORD00270,2026-11-07,C0019,P006,Notebook Pack,Stationery,2,299,0,598.0,Chennai
+ORD00271,2026-11-10,C0098,P004,Running Shoes,Footwear,2,2799,15,4758.3,Delhi
+ORD00272,2026-11-30,C0097,P002,Mechanical Keyboard,Electronics,2,3499,10,6298.2,Mumbai
+ORD00273,2026-11-21,C0111,P008,Denim Jacket,Apparel,5,1899,15,8070.75,Delhi
+ORD00274,2026-11-05,C0061,P006,Notebook Pack,Stationery,2,299,10,538.2,Pune
+ORD00275,2026-11-04,C0046,P005,Steel Water Bottle,Home,3,449,15,1144.95,Mumbai
+ORD00276,2026-11-29,C0005,P002,Mechanical Keyboard,Electronics,3,3499,10,9447.3,Hyderabad
+ORD00277,2026-12-12,C0111,P006,Notebook Pack,Stationery,3,299,0,897.0,Hyderabad
+ORD00278,2026-12-06,C0102,P007,Bluetooth Speaker,Electronics,4,1999,15,6796.6,Delhi
+ORD00279,2026-12-12,C0025,P001,Wireless Mouse,Electronics,4,799,15,2716.6,Chennai
+ORD00280,2026-11-04,C0058,P008,Denim Jacket,Apparel,5,1899,0,9495.0,Hyderabad
+ORD00281,2026-12-12,C0023,P006,Notebook Pack,Stationery,1,299,15,254.15,Hyderabad
+ORD00282,2026-12-04,C0067,P004,Running Shoes,Footwear,4,2799,10,10076.4,Mumbai
+ORD00283,2026-11-19,C0050,P003,Cotton T-Shirt,Apparel,3,599,5,1707.15,Pune
+ORD00284,2026-12-11,C0083,P006,Notebook Pack,Stationery,5,299,0,1495.0,Chennai
+ORD00285,2026-12-06,C0087,P002,Mechanical Keyboard,Electronics,3,3499,0,10497.0,Pune
+ORD00286,2026-11-10,C0043,P005,Steel Water Bottle,Home,3,449,15,1144.95,Hyderabad
+ORD00287,2026-12-12,C0090,P003,Cotton T-Shirt,Apparel,3,599,5,1707.15,Delhi
+ORD00288,2026-12-16,C0011,P007,Bluetooth Speaker,Electronics,2,1999,15,3398.3,Chennai
+ORD00289,2026-12-13,C0090,P007,Bluetooth Speaker,Electronics,3,1999,0,5997.0,Delhi
+ORD00290,2026-11-24,C0003,P002,Mechanical Keyboard,Electronics,4,3499,15,11896.6,Chennai
+ORD00291,2026-11-22,C0099,P005,Steel Water Bottle,Home,2,449,0,898.0,Pune
+ORD00292,2026-11-10,C0010,P004,Running Shoes,Footwear,2,2799,0,5598.0,Chennai
+ORD00293,2026-12-18,C0114,P002,Mechanical Keyboard,Electronics,5,3499,15,14870.75,Mumbai
+ORD00294,2026-11-09,C0077,P001,Wireless Mouse,Electronics,3,799,15,2037.45,Pune
+ORD00295,2026-12-15,C0099,P003,Cotton T-Shirt,Apparel,2,599,0,1198.0,Mumbai
+ORD00296,2026-11-27,C0047,P003,Cotton T-Shirt,Apparel,4,599,0,2396.0,Delhi
+ORD00297,2026-11-19,C0097,P004,Running Shoes,Footwear,4,2799,15,9516.6,Delhi
+ORD00298,2026-11-16,C0040,P008,Denim Jacket,Apparel,2,1899,15,3228.3,Pune
+ORD00299,2026-11-29,C0060,P004,Running Shoes,Footwear,3,2799,15,7137.45,Chennai
+ORD00300,2026-11-27,C0021,P007,Bluetooth Speaker,Electronics,5,1999,15,8495.75,Bengaluru
+ORD00301,2026-12-12,C0062,P003,Cotton T-Shirt,Apparel,3,599,0,1797.0,Chennai
+ORD00302,2026-11-19,C0011,P002,Mechanical Keyboard,Electronics,5,3499,0,17495.0,Bengaluru
+ORD00303,2026-11-10,C0107,P005,Steel Water Bottle,Home,4,449,15,1526.6,Pune
+ORD00304,2026-11-23,C0120,P002,Mechanical Keyboard,Electronics,2,3499,10,6298.2,Hyderabad
+ORD00305,2026-12-03,C0048,P007,Bluetooth Speaker,Electronics,1,1999,10,1799.1,Bengaluru
+ORD00306,2026-11-15,C0004,P007,Bluetooth Speaker,Electronics,1,1999,5,1899.05,Chennai
+ORD00307,2026-11-09,C0005,P002,Mechanical Keyboard,Electronics,3,3499,0,10497.0,Chennai
+ORD00308,2026-11-29,C0079,P008,Denim Jacket,Apparel,2,1899,10,3418.2,Hyderabad
+ORD00309,2026-11-14,C0107,P002,Mechanical Keyboard,Electronics,1,3499,5,3324.05,Bengaluru
+ORD00310,2026-11-16,C0039,P007,Bluetooth Speaker,Electronics,1,1999,5,1899.05,Hyderabad
+ORD00311,2026-12-11,C0102,P001,Wireless Mouse,Electronics,2,799,10,1438.2,Mumbai
+ORD00312,2026-12-02,C0077,P008,Denim Jacket,Apparel,1,1899,0,1899.0,Mumbai
+ORD00313,2026-11-16,C0092,P001,Wireless Mouse,Electronics,5,799,15,3395.75,Bengaluru
+ORD00314,2026-12-10,C0046,P005,Steel Water Bottle,Home,4,449,0,1796.0,Bengaluru
+ORD00315,2026-12-04,C0047,P007,Bluetooth Speaker,Electronics,2,1999,0,3998.0,Hyderabad
+ORD00316,2026-11-03,C0082,P001,Wireless Mouse,Electronics,4,799,10,2876.4,Pune
+ORD00317,2026-11-23,C0101,P006,Notebook Pack,Stationery,3,299,0,897.0,Hyderabad
+ORD00318,2026-12-20,C0075,P006,Notebook Pack,Stationery,2,299,0,598.0,Delhi
+ORD00319,2026-11-23,C0070,P006,Notebook Pack,Stationery,2,299,0,598.0,Chennai
+ORD00320,2026-12-11,C0024,P003,Cotton T-Shirt,Apparel,4,599,10,2156.4,Bengaluru
+ORD00321,2026-11-19,C0026,P002,Mechanical Keyboard,Electronics,4,3499,0,13996.0,Hyderabad
+ORD00322,2026-11-20,C0066,P004,Running Shoes,Footwear,1,2799,5,2659.05,Pune
+ORD00323,2026-12-19,C0083,P008,Denim Jacket,Apparel,3,1899,0,5697.0,Bengaluru
+ORD00324,2026-12-12,C0043,P005,Steel Water Bottle,Home,3,449,0,1347.0,Chennai
+ORD00325,2026-11-26,C0096,P002,Mechanical Keyboard,Electronics,3,3499,10,9447.3,Pune
+ORD00326,2026-12-02,C0089,P007,Bluetooth Speaker,Electronics,3,1999,0,5997.0,Pune
+ORD00327,2026-11-06,C0094,P006,Notebook Pack,Stationery,5,299,5,1420.25,Pune
+ORD00328,2026-11-12,C0070,P002,Mechanical Keyboard,Electronics,4,3499,15,11896.6,Chennai
+ORD00329,2026-11-21,C0085,P006,Notebook Pack,Stationery,1,299,0,299.0,Chennai
+ORD00330,2026-12-16,C0055,P005,Steel Water Bottle,Home,4,449,15,1526.6,Bengaluru
+ORD00331,2026-11-03,C0094,P008,Denim Jacket,Apparel,3,1899,10,5127.3,Chennai
+ORD00332,2026-11-05,C0086,P007,Bluetooth Speaker,Electronics,3,1999,0,5997.0,Delhi
+ORD00333,2026-12-18,C0087,P007,Bluetooth Speaker,Electronics,3,1999,15,5097.45,Bengaluru
+ORD00334,2026-12-14,C0101,P001,Wireless Mouse,Electronics,2,799,15,1358.3,Pune
+ORD00335,2026-11-16,C0100,P001,Wireless Mouse,Electronics,2,799,0,1598.0,Delhi
+ORD00336,2026-12-07,C0005,P006,Notebook Pack,Stationery,3,299,10,807.3,Mumbai
+ORD00337,2026-11-24,C0057,P003,Cotton T-Shirt,Apparel,4,599,5,2276.2,Hyderabad
+ORD00338,2026-11-26,C0041,P003,Cotton T-Shirt,Apparel,5,599,5,2845.25,Delhi
+ORD00339,2026-11-02,C0095,P005,Steel Water Bottle,Home,2,449,0,898.0,Bengaluru
+ORD00340,2026-12-06,C0016,P008,Denim Jacket,Apparel,5,1899,10,8545.5,Chennai
+ORD00341,2026-12-10,C0037,P005,Steel Water Bottle,Home,4,449,0,1796.0,Delhi
+ORD00342,2026-11-09,C0110,P008,Denim Jacket,Apparel,2,1899,0,3798.0,Hyderabad
+ORD00343,2026-11-06,C0104,P008,Denim Jacket,Apparel,2,1899,10,3418.2,Delhi
+ORD00344,2026-12-06,C0070,P006,Notebook Pack,Stationery,3,299,0,897.0,Chennai
+ORD00345,2026-11-24,C0066,P005,Steel Water Bottle,Home,2,449,0,898.0,Bengaluru
+ORD00346,2026-11-16,C0102,P002,Mechanical Keyboard,Electronics,2,3499,0,6998.0,Pune
+ORD00347,2026-12-07,C0048,P001,Wireless Mouse,Electronics,3,799,15,2037.45,Pune
+ORD00348,2026-11-05,C0040,P003,Cotton T-Shirt,Apparel,5,599,0,2995.0,Pune
+ORD00349,2026-12-20,C0053,P008,Denim Jacket,Apparel,5,1899,10,8545.5,Mumbai
+ORD00350,2026-12-12,C0010,P002,Mechanical Keyboard,Electronics,2,3499,5,6648.1,Pune
+ORD00351,2026-11-09,C0113,P008,Denim Jacket,Apparel,5,1899,5,9020.25,Mumbai
+ORD00352,2026-12-03,C0117,P003,Cotton T-Shirt,Apparel,2,599,10,1078.2,Hyderabad
+ORD00353,2026-11-20,C0022,P002,Mechanical Keyboard,Electronics,5,3499,0,17495.0,Bengaluru
+ORD00354,2026-12-04,C0115,P006,Notebook Pack,Stationery,2,299,5,568.1,Chennai
+ORD00355,2026-12-11,C0071,P002,Mechanical Keyboard,Electronics,3,3499,0,10497.0,Chennai
+ORD00356,2026-12-05,C0012,P003,Cotton T-Shirt,Apparel,3,599,15,1527.45,Mumbai
+ORD00357,2026-11-10,C0022,P003,Cotton T-Shirt,Apparel,5,599,15,2545.75,Delhi
+ORD00358,2026-11-02,C0011,P006,Notebook Pack,Stationery,5,299,0,1495.0,Hyderabad
+ORD00359,2026-11-27,C0080,P005,Steel Water Bottle,Home,2,449,15,763.3,Delhi
+ORD00360,2026-11-19,C0083,P001,Wireless Mouse,Electronics,4,799,15,2716.6,Chennai
+ORD00361,2026-11-20,C0059,P008,Denim Jacket,Apparel,2,1899,10,3418.2,Hyderabad
+ORD00362,2026-11-27,C0062,P001,Wireless Mouse,Electronics,2,799,10,1438.2,Pune
+ORD00363,2026-11-10,C0041,P004,Running Shoes,Footwear,3,2799,15,7137.45,Delhi
+ORD00364,2026-11-09,C0098,P006,Notebook Pack,Stationery,3,299,10,807.3,Chennai
+ORD00365,2026-11-30,C0016,P002,Mechanical Keyboard,Electronics,3,3499,0,10497.0,Chennai
+ORD00366,2026-11-07,C0007,P008,Denim Jacket,Apparel,2,1899,0,3798.0,Chennai
+ORD00367,2026-11-16,C0111,P007,Bluetooth Speaker,Electronics,5,1999,10,8995.5,Bengaluru
+ORD00368,2026-11-13,C0098,P006,Notebook Pack,Stationery,5,299,5,1420.25,Bengaluru
+ORD00369,2026-12-02,C0113,P008,Denim Jacket,Apparel,5,1899,10,8545.5,Chennai
+ORD00370,2026-11-26,C0065,P008,Denim Jacket,Apparel,1,1899,0,1899.0,Pune
+ORD00371,2026-11-23,C0007,P004,Running Shoes,Footwear,2,2799,15,4758.3,Hyderabad
+ORD00372,2026-12-12,C0087,P005,Steel Water Bottle,Home,4,449,15,1526.6,Pune
+ORD00373,2026-11-07,C0056,P005,Steel Water Bottle,Home,5,449,0,2245.0,Bengaluru
+ORD00374,2026-11-24,C0006,P005,Steel Water Bottle,Home,3,449,10,1212.3,Pune
+ORD00375,2026-11-13,C0047,P001,Wireless Mouse,Electronics,5,799,15,3395.75,Mumbai
+ORD00376,2026-12-03,C0058,P005,Steel Water Bottle,Home,1,449,10,404.1,Mumbai
+ORD00377,2026-11-08,C0017,P005,Steel Water Bottle,Home,5,449,15,1908.25,Hyderabad
+ORD00378,2026-12-06,C0047,P007,Bluetooth Speaker,Electronics,3,1999,5,5697.15,Bengaluru
+ORD00379,2026-11-26,C0065,P004,Running Shoes,Footwear,5,2799,15,11895.75,Hyderabad
+ORD00380,2026-12-16,C0043,P001,Wireless Mouse,Electronics,1,799,0,799.0,Pune
+ORD00381,2026-12-03,C0018,P008,Denim Jacket,Apparel,2,1899,15,3228.3,Chennai
+ORD00382,2026-12-10,C0095,P006,Notebook Pack,Stationery,2,299,10,538.2,Chennai
+ORD00383,2026-12-05,C0063,P006,Notebook Pack,Stationery,5,299,15,1270.75,Delhi
+ORD00384,2026-11-24,C0043,P005,Steel Water Bottle,Home,4,449,0,1796.0,Delhi
+ORD00385,2026-11-20,C0102,P002,Mechanical Keyboard,Electronics,4,3499,15,11896.6,Delhi
+ORD00386,2026-11-17,C0084,P001,Wireless Mouse,Electronics,5,799,10,3595.5,Mumbai
+ORD00387,2026-12-01,C0022,P004,Running Shoes,Footwear,1,2799,15,2379.15,Mumbai
+ORD00388,2026-11-03,C0074,P007,Bluetooth Speaker,Electronics,2,1999,0,3998.0,Delhi
+ORD00389,2026-11-29,C0041,P002,Mechanical Keyboard,Electronics,2,3499,0,6998.0,Pune
+ORD00390,2026-11-27,C0065,P003,Cotton T-Shirt,Apparel,4,599,0,2396.0,Mumbai
+ORD00391,2026-12-04,C0027,P008,Denim Jacket,Apparel,1,1899,0,1899.0,Mumbai
+ORD00392,2026-11-25,C0041,P006,Notebook Pack,Stationery,4,299,15,1016.6,Bengaluru
+ORD00393,2026-12-05,C0046,P008,Denim Jacket,Apparel,5,1899,5,9020.25,Delhi
+ORD00394,2026-11-13,C0032,P005,Steel Water Bottle,Home,5,449,10,2020.5,Chennai
+ORD00395,2026-12-20,C0037,P005,Steel Water Bottle,Home,2,449,5,853.1,Delhi
+ORD00396,2026-12-01,C0045,P004,Running Shoes,Footwear,4,2799,5,10636.2,Mumbai
+ORD00397,2026-12-07,C0087,P005,Steel Water Bottle,Home,3,449,0,1347.0,Mumbai
+ORD00398,2026-12-20,C0103,P007,Bluetooth Speaker,Electronics,4,1999,5,7596.2,Bengaluru
+ORD00399,2026-12-16,C0011,P005,Steel Water Bottle,Home,1,449,5,426.55,Chennai
+ORD00400,2026-11-14,C0026,P008,Denim Jacket,Apparel,3,1899,10,5127.3,Mumbai
+ORD00401,2026-11-09,C0014,P005,Steel Water Bottle,Home,5,449,5,2132.75,Mumbai
+ORD00402,2026-12-13,C0116,P004,Running Shoes,Footwear,2,2799,0,5598.0,Mumbai
+ORD00403,2026-11-07,C0053,P004,Running Shoes,Footwear,2,2799,0,5598.0,Chennai
+ORD00404,2026-11-01,C0071,P008,Denim Jacket,Apparel,1,1899,0,1899.0,Bengaluru
+ORD00405,2026-12-12,C0026,P007,Bluetooth Speaker,Electronics,4,1999,10,7196.4,Chennai
+ORD00406,2026-12-20,C0012,P006,Notebook Pack,Stationery,3,299,0,897.0,Delhi
+ORD00407,2026-11-12,C0054,P004,Running Shoes,Footwear,5,2799,0,13995.0,Bengaluru
+ORD00408,2026-11-12,C0120,P001,Wireless Mouse,Electronics,4,799,10,2876.4,Delhi
+ORD00409,2026-11-20,C0073,P005,Steel Water Bottle,Home,1,449,0,449.0,Mumbai
+ORD00410,2026-11-30,C0083,P002,Mechanical Keyboard,Electronics,3,3499,5,9972.15,Mumbai
+ORD00411,2026-11-30,C0035,P008,Denim Jacket,Apparel,2,1899,15,3228.3,Bengaluru
+ORD00412,2026-12-17,C0059,P002,Mechanical Keyboard,Electronics,3,3499,0,10497.0,Delhi
+ORD00413,2026-12-18,C0044,P005,Steel Water Bottle,Home,2,449,0,898.0,Chennai
+ORD00414,2026-12-11,C0115,P004,Running Shoes,Footwear,2,2799,15,4758.3,Pune
+ORD00415,2026-11-06,C0052,P007,Bluetooth Speaker,Electronics,5,1999,5,9495.25,Delhi
+ORD00416,2026-12-01,C0042,P002,Mechanical Keyboard,Electronics,2,3499,0,6998.0,Bengaluru
+ORD00417,2026-11-16,C0058,P001,Wireless Mouse,Electronics,3,799,10,2157.3,Chennai
+ORD00418,2026-12-17,C0074,P006,Notebook Pack,Stationery,3,299,15,762.45,Hyderabad
+ORD00419,2026-11-04,C0086,P005,Steel Water Bottle,Home,3,449,0,1347.0,Hyderabad
+ORD00420,2026-11-26,C0088,P008,Denim Jacket,Apparel,3,1899,0,5697.0,Mumbai
+ORD00421,2026-11-24,C0079,P005,Steel Water Bottle,Home,1,449,5,426.55,Bengaluru
+ORD00422,2026-11-10,C0059,P004,Running Shoes,Footwear,2,2799,10,5038.2,Delhi
+ORD00423,2026-12-01,C0097,P006,Notebook Pack,Stationery,4,299,15,1016.6,Mumbai
+ORD00424,2026-11-06,C0068,P004,Running Shoes,Footwear,2,2799,15,4758.3,Pune
+ORD00425,2026-11-08,C0008,P006,Notebook Pack,Stationery,1,299,15,254.15,Mumbai
+ORD00426,2026-11-10,C0022,P004,Running Shoes,Footwear,5,2799,15,11895.75,Chennai
+ORD00427,2026-12-16,C0075,P008,Denim Jacket,Apparel,1,1899,0,1899.0,Pune
+ORD00428,2026-11-04,C0059,P002,Mechanical Keyboard,Electronics,5,3499,10,15745.5,Bengaluru
+ORD00429,2026-11-04,C0072,P007,Bluetooth Speaker,Electronics,4,1999,15,6796.6,Pune
+ORD00430,2026-11-17,C0105,P005,Steel Water Bottle,Home,1,449,10,404.1,Hyderabad
+ORD00431,2026-11-03,C0055,P004,Running Shoes,Footwear,5,2799,0,13995.0,Chennai
+ORD00432,2026-11-05,C0120,P002,Mechanical Keyboard,Electronics,5,3499,0,17495.0,Pune
+ORD00433,2026-11-12,C0099,P001,Wireless Mouse,Electronics,3,799,10,2157.3,Bengaluru
+ORD00434,2026-11-29,C0112,P007,Bluetooth Speaker,Electronics,3,1999,10,5397.3,Pune
+ORD00435,2026-11-09,C0084,P007,Bluetooth Speaker,Electronics,1,1999,15,1699.15,Chennai
+ORD00436,2026-11-26,C0068,P002,Mechanical Keyboard,Electronics,2,3499,15,5948.3,Bengaluru
+ORD00437,2026-11-20,C0060,P004,Running Shoes,Footwear,1,2799,0,2799.0,Delhi
+ORD00438,2026-11-15,C0032,P007,Bluetooth Speaker,Electronics,5,1999,10,8995.5,Pune
+ORD00439,2026-11-13,C0120,P006,Notebook Pack,Stationery,2,299,5,568.1,Delhi
+ORD00440,2026-12-10,C0099,P002,Mechanical Keyboard,Electronics,1,3499,10,3149.1,Hyderabad
+ORD00441,2026-11-07,C0077,P004,Running Shoes,Footwear,2,2799,0,5598.0,Hyderabad
+ORD00442,2026-11-16,C0095,P008,Denim Jacket,Apparel,5,1899,0,9495.0,Hyderabad
+ORD00443,2026-12-05,C0028,P007,Bluetooth Speaker,Electronics,4,1999,0,7996.0,Hyderabad
+ORD00444,2026-11-15,C0105,P003,Cotton T-Shirt,Apparel,5,599,5,2845.25,Delhi
+ORD00445,2026-12-20,C0087,P006,Notebook Pack,Stationery,5,299,15,1270.75,Chennai
+ORD00446,2026-12-13,C0067,P004,Running Shoes,Footwear,3,2799,0,8397.0,Bengaluru
+ORD00447,2026-11-04,C0072,P007,Bluetooth Speaker,Electronics,3,1999,5,5697.15,Mumbai
+ORD00448,2026-12-02,C0007,P003,Cotton T-Shirt,Apparel,4,599,15,2036.6,Chennai
+ORD00449,2026-12-15,C0054,P007,Bluetooth Speaker,Electronics,5,1999,5,9495.25,Pune
+ORD00450,2026-11-12,C0097,P003,Cotton T-Shirt,Apparel,3,599,10,1617.3,Mumbai
+ORD00451,2026-11-20,C0110,P008,Denim Jacket,Apparel,2,1899,0,3798.0,Delhi
+ORD00452,2026-12-06,C0053,P003,Cotton T-Shirt,Apparel,4,599,0,2396.0,Pune
+ORD00453,2026-11-17,C0027,P003,Cotton T-Shirt,Apparel,4,599,0,2396.0,Chennai
+ORD00454,2026-11-06,C0069,P002,Mechanical Keyboard,Electronics,4,3499,5,13296.2,Delhi
+ORD00455,2026-11-25,C0087,P004,Running Shoes,Footwear,1,2799,5,2659.05,Mumbai
+ORD00456,2026-12-19,C0076,P001,Wireless Mouse,Electronics,1,799,0,799.0,Delhi
+ORD00457,2026-11-22,C0039,P004,Running Shoes,Footwear,4,2799,0,11196.0,Hyderabad
+ORD00458,2026-12-18,C0097,P004,Running Shoes,Footwear,2,2799,0,5598.0,Pune
+ORD00459,2026-11-26,C0118,P004,Running Shoes,Footwear,5,2799,0,13995.0,Bengaluru
+ORD00460,2026-11-30,C0069,P006,Notebook Pack,Stationery,3,299,10,807.3,Delhi
+ORD00461,2026-11-24,C0066,P006,Notebook Pack,Stationery,3,299,5,852.15,Pune
+ORD00462,2026-12-19,C0108,P008,Denim Jacket,Apparel,1,1899,10,1709.1,Chennai
+ORD00463,2026-11-27,C0006,P004,Running Shoes,Footwear,3,2799,5,7977.15,Mumbai
+ORD00464,2026-11-17,C0071,P004,Running Shoes,Footwear,2,2799,0,5598.0,Mumbai
+ORD00465,2026-11-13,C0043,P007,Bluetooth Speaker,Electronics,3,1999,0,5997.0,Bengaluru
+ORD00466,2026-12-02,C0071,P007,Bluetooth Speaker,Electronics,5,1999,0,9995.0,Delhi
+ORD00467,2026-12-17,C0083,P006,Notebook Pack,Stationery,3,299,10,807.3,Delhi
+ORD00468,2026-12-17,C0102,P008,Denim Jacket,Apparel,4,1899,0,7596.0,Chennai
+ORD00469,2026-12-02,C0024,P003,Cotton T-Shirt,Apparel,2,599,15,1018.3,Mumbai
+ORD00470,2026-11-05,C0105,P001,Wireless Mouse,Electronics,5,799,0,3995.0,Delhi
+ORD00471,2026-11-09,C0108,P001,Wireless Mouse,Electronics,1,799,10,719.1,Delhi
+ORD00472,2026-11-01,C0028,P004,Running Shoes,Footwear,1,2799,0,2799.0,Mumbai
+ORD00473,2026-12-10,C0082,P008,Denim Jacket,Apparel,3,1899,0,5697.0,Delhi
+ORD00474,2026-11-01,C0069,P008,Denim Jacket,Apparel,4,1899,0,7596.0,Mumbai
+ORD00475,2026-12-04,C0093,P007,Bluetooth Speaker,Electronics,1,1999,0,1999.0,Chennai
+ORD00476,2026-12-15,C0087,P005,Steel Water Bottle,Home,1,449,15,381.65,Pune
+ORD00477,2026-12-04,C0020,P003,Cotton T-Shirt,Apparel,1,599,0,599.0,Bengaluru
+ORD00478,2026-11-17,C0105,P004,Running Shoes,Footwear,5,2799,15,11895.75,Chennai
+ORD00479,2026-11-24,C0052,P005,Steel Water Bottle,Home,4,449,0,1796.0,Pune
+ORD00480,2026-12-14,C0106,P004,Running Shoes,Footwear,2,2799,5,5318.1,Hyderabad
+ORD00481,2026-11-25,C0049,P001,Wireless Mouse,Electronics,1,799,10,719.1,Mumbai
+ORD00482,2026-12-15,C0022,P008,Denim Jacket,Apparel,1,1899,0,1899.0,Hyderabad
+ORD00483,2026-12-07,C0110,P008,Denim Jacket,Apparel,4,1899,5,7216.2,Hyderabad
+ORD00484,2026-12-15,C0114,P001,Wireless Mouse,Electronics,2,799,0,1598.0,Mumbai
+ORD00485,2026-11-05,C0088,P008,Denim Jacket,Apparel,3,1899,0,5697.0,Chennai
+ORD00486,2026-11-02,C0027,P001,Wireless Mouse,Electronics,2,799,5,1518.1,Mumbai
+ORD00487,2026-11-20,C0021,P003,Cotton T-Shirt,Apparel,4,599,0,2396.0,Mumbai
+ORD00488,2026-12-14,C0115,P004,Running Shoes,Footwear,5,2799,10,12595.5,Mumbai
+ORD00489,2026-12-15,C0093,P006,Notebook Pack,Stationery,4,299,0,1196.0,Hyderabad
+ORD00490,2026-11-28,C0030,P006,Notebook Pack,Stationery,1,299,0,299.0,Hyderabad
+ORD00491,2026-12-09,C0051,P006,Notebook Pack,Stationery,5,299,15,1270.75,Chennai
+ORD00492,2026-12-02,C0030,P001,Wireless Mouse,Electronics,3,799,10,2157.3,Chennai
+ORD00493,2026-12-14,C0075,P007,Bluetooth Speaker,Electronics,4,1999,0,7996.0,Delhi
+ORD00494,2026-11-19,C0103,P007,Bluetooth Speaker,Electronics,1,1999,15,1699.15,Bengaluru
+ORD00495,2026-11-10,C0049,P002,Mechanical Keyboard,Electronics,1,3499,5,3324.05,Delhi
+ORD00496,2026-11-24,C0014,P003,Cotton T-Shirt,Apparel,4,599,5,2276.2,Hyderabad
+ORD00497,2026-11-24,C0098,P001,Wireless Mouse,Electronics,3,799,10,2157.3,Chennai
+ORD00498,2026-11-12,C0056,P002,Mechanical Keyboard,Electronics,2,3499,0,6998.0,Pune
+ORD00499,2026-11-06,C0046,P007,Bluetooth Speaker,Electronics,1,1999,0,1999.0,Mumbai
+ORD00500,2026-11-21,C0111,P002,Mechanical Keyboard,Electronics,5,3499,15,14870.75,Pune
+ORD00001,2026-11-16,C0029,P002,Mechanical Keyboard,Electronics,1,3499,5,3324.05,Bengaluru
+ORD90001,2026-12-01,,P002,Mechanical Keyboard,Electronics,5,3499,0,17495.0,Hyderabad
+ORD90002,2026-11-15,C0065,P001,Wireless Mouse,Electronics,1,799,0,-100,Mumbai
+ORD90003,not-a-date,C0084,P001,Wireless Mouse,Electronics,5,799,0,3995.0,Delhi
